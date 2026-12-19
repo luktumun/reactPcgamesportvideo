@@ -1,0 +1,224 @@
+/* ==========================
+   Modern pc-game.css
+   ========================== */
+
+.wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 35px;
+}
+
+.wrapper > h2 {
+  margin-bottom: 24px;
+  color: #f7fafc;
+  font-size: clamp(24px, 3vw, 36px);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(320px, 500px) minmax(280px, 1fr);
+  align-items: start;
+  gap: 28px;
+  margin-bottom: 28px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+}
+
+.card-left {
+  min-width: 0;
+}
+
+.card-right {
+  min-width: 0;
+  padding-top: 58px;
+}
+
+.thumbnail-wrapper,
+.video-frame {
+  display: block;
+  width: 100%;
+}
+
+.thumbnail {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.play-icon {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: clamp(38px, 7vw, 64px);
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.8));
+}
+
+.thumbnail-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.video-title {
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+  font-size: clamp(18px, 2.2vw, 24px);
+  line-height: 1.35;
+}
+
+.video-frame,
+youtube-player {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+.video-frame iframe,
+youtube-player iframe {
+  width: 100% !important;
+  aspect-ratio: 16 / 9;
+  height: auto !important;
+}
+
+.video-description {
+  line-height: 1.7;
+}
+
+.video-description ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.download-link {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.download-link a,
+.magnet-link {
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.download-link a:hover,
+.magnet-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .wrapper {
+    padding-inline: 24px;
+  }
+
+  .card {
+    grid-template-columns: minmax(300px, 42%) minmax(260px, 1fr);
+    gap: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .wrapper {
+    padding: 24px 20px;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .card-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    padding: 18px 12px;
+  }
+
+  .card {
+    gap: 14px;
+    margin-bottom: 16px;
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .video-description {
+    font-size: 14px;
+  }
+
+  .video-description ul {
+    padding-left: 18px;
+  }
+
+  .download-link {
+    margin-top: 14px;
+  }
+}
+
+.pc-game-wrapper {
+  padding: 35px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 20px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.game-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.5);
+  border-color: #00f5d4;
+}
+
+.game-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 14px;
+}
+
+.game-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #00f5d4;
+  margin-bottom: 12px;
+}
+
+.game-download {
+  padding: 12px 16px;
+  background: #1b263b;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+  color: #00f5d4;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: 0.3s;
+}
+
+.game-download:hover {
+  background: #00f5d4;
+  color: #0d1b2a;
+  box-shadow: 0 0 12px #00f5d4;
+}
+

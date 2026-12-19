@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules/
+
+# Angular build and cache files
+/dist/
+/out-tsc/
+/.angular/
+.cache/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Netlify generated files
+/.netlify/
+
+# Cypress generated files
+/cypress/screenshots/
+/cypress/videos/
+
+# Test coverage
+/coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
