@@ -1,5 +1,3 @@
-export type SourceType = 'youtube' | 'dropbox' | 'magnet' | 'unknown';
-
 export interface Game {
   _id: string;
   title: string;
@@ -7,5 +5,4 @@ export interface Game {
   url1?: string;
   description?: string;
   image?: string;
- 
 }

@@ -1,9 +1,8 @@
 # Dependencies
 /node_modules/
 
-# Angular build and cache files
+# Build and cache files
 /dist/
-/out-tsc/
 /.angular/
 .cache/
 

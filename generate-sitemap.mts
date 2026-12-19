@@ -1,4 +1,4 @@
-import fs from 'fs';
+import * as fs from 'node:fs';
 import axios from 'axios';
 
 // ✅ Replace with your actual values
@@ -118,8 +118,8 @@ ${[...gameUrls, ...videoUrls].join('\n')}
 </urlset>`;
 
   try {
-    fs.mkdirSync('dist', { recursive: true });
-    fs.writeFileSync('dist/sitemap.xml', sitemap);
+    fs.mkdirSync('dist/pcgame-sportvideo', { recursive: true });
+    fs.writeFileSync('dist/pcgame-sportvideo/sitemap.xml', sitemap);
     console.log(`✅ Sitemap generated with ${gameUrls.length + videoUrls.length} entries`);
   } catch (err) {
     console.error('❌ Failed to write sitemap.xml:', err);

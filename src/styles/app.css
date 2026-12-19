@@ -1,5 +1,5 @@
 /* ==========================
-   Modern app.css (2025 UI Enhanced)
+   React app layout and shared styles
    ========================== */
 
 /* Global Reset */
@@ -88,6 +88,27 @@ video {
   border-color: rgba(85, 239, 176, 0.35);
   background: rgba(85, 239, 176, 0.08);
   outline: none;
+}
+
+.thumbnail-wrapper {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: left;
+}
+
+.thumbnail-wrapper:focus-visible {
+  outline: 3px solid #55efb0;
+  outline-offset: 3px;
+}
+
+.video-frame {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
 }
 
 @media (max-width: 760px) {
